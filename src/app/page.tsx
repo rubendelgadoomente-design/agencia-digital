@@ -80,7 +80,7 @@ export default function Home() {
             <p className="mt-4 text-lg text-gray-600">No vendemos webs bonitas. Vendemos infraestructuras digitales comprobadas.</p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-3 gap-8">
             {/* Caso 1: Reparaciones Manzanares (Mi propia empresa) */}
             <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-lg transition-shadow">
               {/* Contenedor de Imagen */}
@@ -135,6 +135,36 @@ export default function Home() {
                 <li className="flex items-center gap-2"><span className="text-blue-600">✓</span> Diseñado para resolver dudas por WhatsApp sin atender cada mensaje</li>
                 <li className="flex items-center gap-2"><span className="text-blue-600">✓</span> Pensado para captar reservas fuera de horario</li>
               </ul>
+            </div>
+
+            {/* Caso 3: Asociación de Comerciantes de Manzanares el Real */}
+            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-lg transition-shadow">
+              {/* Contenedor de Imagen */}
+              <div className="w-full h-48 rounded-xl mb-6 overflow-hidden relative shadow-inner border border-gray-200">
+                {/* TODO captura: subir /public/comerciantes-manzanares.png y sustituir este bloque por Página de inicio de la web de la Asociación de Comerciantes de Manzanares el Real */}
+                <div className="w-full h-full bg-gray-100 flex items-center justify-center">
+                  <span className="text-sm text-gray-400">comerciantesmanzanares.es</span>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3 mb-4">
+                <span className="bg-gray-200 text-gray-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Proyecto voluntario</span>
+                <span className="text-sm font-semibold text-gray-500">Manzanares el Real</span>
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">Web de la Asociación de Comerciantes de Manzanares el Real</h3>
+              <p className="text-gray-600 mb-6 leading-relaxed">
+                {"Directorio de los comercios asociados de Manzanares el Real, desarrollado de forma voluntaria como socio de la asociación. Next.js, fichas con datos estructurados (schema LocalBusiness), horario 'abierto ahora' y página de farmacias de guardia."}
+              </p>
+              <a
+                href="https://www.comerciantesmanzanares.es/"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700 hover:underline transition-colors"
+              >
+                Ver la web
+                <span aria-hidden="true">↗</span>
+                <span className="sr-only"> (se abre en una pestaña nueva)</span>
+              </a>
             </div>
           </div>
         </div>
